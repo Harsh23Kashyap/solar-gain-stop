@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "cases": 2048,
+  "scenes": 16,
+  "field_nodes": 512,
+  "max_independent_field_error": 2.220446049250313e-15,
+  "all_saved_transitions": 1310720,
+  "scalar_replay_transitions": 10240,
+  "normalized_interval_equal": true,
+  "limits": "Checks the frozen numerical model, not physical sensor or PV fidelity."
+}

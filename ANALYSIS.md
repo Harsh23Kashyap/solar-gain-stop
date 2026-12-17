@@ -1,0 +1,5 @@
+# Scope and arithmetic
+
+For p_i=a_iE_i and a_i in[1−g,1+g], E_i lies in[p_i/(1+g),p_i/(1−g)]. A positive ordered difference is certified when p_+/(1+g)>p_-/(1−g), equivalently p_+−p_->g(p_++p_-). The negative case is symmetric. The numerical1e-12margin is multiplied consistently by1−g² in the interval implementation. Thus any advantage over the normalized rule would be an implementation discrepancy. The bound certifies ordering of detector readings only; it cannot certify a gain in true panel irradiance, a global optimum, or safe hardware operation.
+
+Equal scene weighting: each scene contributes32primary cases. Bootstrap resamples16scene means10000times usingPCG64seed20261217. It expresses variation among this selected cohort, not random sampling of deployment environments. All gain settings and worst primary losses are retained in results/summary.json. Primary result is negative in irradiance. Current model has no integrated actuator energy, so path reduction is not a net-energy gain.

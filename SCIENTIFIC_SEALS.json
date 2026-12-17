@@ -1,0 +1,31 @@
+{
+  "files": {
+    "PROTOCOL.md": "7f17894133c8ca42a3a22c6ed3c7c5b1e02a861ea07a6665dac1d1c6d13a342d",
+    "cohort.json": "348f219289c116b27255270c1807d078c333d164b3eeda072ecb19e9e54d310c",
+    "research/model.py": "ba59beb3ff05ec5985e74f0ca07e9dc8baecd3e29cf696a7bb040e8540d558ed",
+    "research/collect.py": "94813a5e79cb9360e1603b9de2cca704c9c6b38d41ba1bee3dbb5c8ed1fe265b",
+    "research/preflight.py": "72e35a2dc3aa384e7f1de49078622bf8cea3af509995d4e6a7c68c2deaaf4655",
+    "research/check.py": "3fc35f3f6daf30167330534efa262d07f0c4be79e71572a1eb5bb535b3c2f103",
+    "research/analyze.py": "0e07cc915de1685735840403e74d0160d8990b73375106264520bcef7a76770e",
+    "results/aerodynamics_workshop.npz": "33cb573f40115e85f6c25028f97ee06c81070c8139bf4010f38db7d9fd6a397f",
+    "results/anniversary_lounge.npz": "8ace069b9ee9c26df3cad2431323d30cb2124fa7986743afbffb7ec320e7f7dd",
+    "results/bloem_train_track_cloudy.npz": "4aa3df3cb47e04a943de18a9ef94546622af063b9b1b0a111251285efab433cf",
+    "results/braustuble_alley.npz": "ab56864ed9d4d8f2054c85a1e48923f2dfbb41f23095cd89329e53a29dd30fda",
+    "results/cases.json": "50e92fb579935a7c60368430bd60823aae1983f2ffb695f0f1f7ec60356e7f3a",
+    "results/execution.json": "aceaa59c858752faa8964a4de3372129cc807a099c865b34060e04c4d1903274",
+    "results/independent-check.json": "217a177c0d699dde719dfbb62149655f4fcfd1b15c3411fb6e7477167f6efed3",
+    "results/metro_noord.npz": "fa351e77983842ff9915399a6462e7ddda09f7ce51ccc39be76f7c330111a11d",
+    "results/old_room.npz": "e760333002a257596d27dd9961264029b0758841d7676ec6caa51ec353482b63",
+    "results/palermo_park.npz": "f96d4c48406ee0fe1b31f40fa50d8a9688b19cb14901287ff47b2d5955fcaab0",
+    "results/pretville_cinema.npz": "85eab481e7715c746ceced667df77eefe3ed91d357f8b3325b246286d265b638",
+    "results/residential_garden.npz": "007286ac4d953c9f96d7e385f707215cdb1b544ac258f3a5830a5b7b450089bb",
+    "results/signal_hill_sunrise.npz": "2a1ccebba309674003e0e6c95309bd24006d71dfde5ab2cc3e433890be96b133",
+    "results/squash_court.npz": "3e001184f1db0ba5262d88c632590517eb666bc69c50263418179d721becfefa",
+    "results/summary.json": "9a0d5ffe6c660874b67afdd0175c701deb60bcce3f51e3581b58150ab450f8c6",
+    "results/summer_stage_02.npz": "bbb6f7b72590a1a1fb3949b8cbb5d5d7814733fd576fb87ac460d77e7859422d",
+    "results/vatican_road.npz": "cf70c8bc5259ec7522a05a669b5b90dac97390b84ccee913ce74b6a2aa2c3085",
+    "results/vintage_measuring_lab.npz": "0aeb878422d4c4c53faec4b18d452b169b3d7744a0c1cac7b37ff73fde02617c",
+    "results/white_chapel.npz": "159d1d4b6c33bb437a56617f9f9dd8ae468d93ad0d23e23cf5e40cc90ee4cb62",
+    "results/wide_street_01.npz": "785d36974e01ab74981ddd8661f69b1bb329e9c4d88ee5310c93366ed67a0edc"
+  }
+}

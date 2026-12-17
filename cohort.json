@@ -1,0 +1,262 @@
+{
+  "catalog_sha256": "02bb9ef7223336339dd2daeffe4aa8b7af8c617e407c384a1fe1c59491471168",
+  "selection": "first 8 SHA256(solar-gain-v1:asset_id) per disjoint stratum; no score-based replacements",
+  "scenes": [
+    {
+      "id": "summer_stage_02",
+      "stratum": "outdoor_urban",
+      "authors": {
+        "Sergej Majboroda": "All"
+      },
+      "categories": [
+        "outdoor",
+        "urban",
+        "nature",
+        "morning-afternoon",
+        "clear",
+        "low contrast",
+        "natural light"
+      ],
+      "page": "https://polyhaven.com/a/summer_stage_02"
+    },
+    {
+      "id": "vatican_road",
+      "stratum": "outdoor_urban",
+      "authors": {
+        "Greg Zaal": "All",
+        "Rico Cilliers": "Backplates"
+      },
+      "categories": [
+        "outdoor",
+        "urban",
+        "sunrise-sunset",
+        "clear",
+        "medium contrast",
+        "natural light"
+      ],
+      "page": "https://polyhaven.com/a/vatican_road"
+    },
+    {
+      "id": "residential_garden",
+      "stratum": "outdoor_urban",
+      "authors": {
+        "Greg Zaal": "All",
+        "Rico Cilliers": "Backplates"
+      },
+      "categories": [
+        "outdoor",
+        "urban",
+        "midday",
+        "overcast",
+        "low contrast",
+        "natural light"
+      ],
+      "page": "https://polyhaven.com/a/residential_garden"
+    },
+    {
+      "id": "palermo_park",
+      "stratum": "outdoor_urban",
+      "authors": {
+        "Andreas Mischok": "All"
+      },
+      "categories": [
+        "outdoor",
+        "nature",
+        "urban",
+        "morning-afternoon",
+        "low contrast",
+        "natural light"
+      ],
+      "page": "https://polyhaven.com/a/palermo_park"
+    },
+    {
+      "id": "signal_hill_sunrise",
+      "stratum": "outdoor_urban",
+      "authors": {
+        "Greg Zaal": "All",
+        "Rico Cilliers": "Backplates"
+      },
+      "categories": [
+        "outdoor",
+        "nature",
+        "urban",
+        "sunrise-sunset",
+        "partly cloudy",
+        "high contrast",
+        "natural light"
+      ],
+      "page": "https://polyhaven.com/a/signal_hill_sunrise"
+    },
+    {
+      "id": "braustuble_alley",
+      "stratum": "outdoor_urban",
+      "authors": {
+        "Elvis Posa": "All"
+      },
+      "categories": [
+        "outdoor",
+        "urban",
+        "natural light",
+        "low contrast",
+        "overcast",
+        "midday"
+      ],
+      "page": "https://polyhaven.com/a/braustuble_alley"
+    },
+    {
+      "id": "bloem_train_track_cloudy",
+      "stratum": "outdoor_urban",
+      "authors": {
+        "Jenelle van Heerden": "Photography",
+        "Greg Zaal": "Processing"
+      },
+      "categories": [
+        "nature",
+        "outdoor",
+        "natural light",
+        "partly cloudy",
+        "low contrast",
+        "morning-afternoon",
+        "urban"
+      ],
+      "page": "https://polyhaven.com/a/bloem_train_track_cloudy"
+    },
+    {
+      "id": "wide_street_01",
+      "stratum": "outdoor_urban",
+      "authors": {
+        "Sergej Majboroda": "All"
+      },
+      "categories": [
+        "outdoor",
+        "urban",
+        "midday",
+        "clear",
+        "high contrast",
+        "natural light"
+      ],
+      "page": "https://polyhaven.com/a/wide_street_01"
+    },
+    {
+      "id": "old_room",
+      "stratum": "indoor",
+      "authors": {
+        "Sergej Majboroda": "All"
+      },
+      "categories": [
+        "indoor",
+        "urban",
+        "morning-afternoon",
+        "low contrast",
+        "natural light"
+      ],
+      "page": "https://polyhaven.com/a/old_room"
+    },
+    {
+      "id": "aerodynamics_workshop",
+      "stratum": "indoor",
+      "authors": {
+        "Oliksiy Yakovlyev": "All"
+      },
+      "categories": [
+        "indoor",
+        "urban",
+        "morning-afternoon",
+        "medium contrast",
+        "natural light",
+        "artificial light"
+      ],
+      "page": "https://polyhaven.com/a/aerodynamics_workshop"
+    },
+    {
+      "id": "vintage_measuring_lab",
+      "stratum": "indoor",
+      "authors": {
+        "Oliksiy Yakovlyev": "All"
+      },
+      "categories": [
+        "indoor",
+        "urban",
+        "medium contrast",
+        "natural light",
+        "artificial light"
+      ],
+      "page": "https://polyhaven.com/a/vintage_measuring_lab"
+    },
+    {
+      "id": "pretville_cinema",
+      "stratum": "indoor",
+      "authors": {
+        "Dimitrios Savva": "Photography",
+        "Jarod Guest": "Processing"
+      },
+      "categories": [
+        "indoor",
+        "artificial light",
+        "medium contrast",
+        "urban"
+      ],
+      "page": "https://polyhaven.com/a/pretville_cinema"
+    },
+    {
+      "id": "anniversary_lounge",
+      "stratum": "indoor",
+      "authors": {
+        "Greg Zaal": "All"
+      },
+      "categories": [
+        "indoor",
+        "urban",
+        "medium contrast",
+        "natural light",
+        "artificial light"
+      ],
+      "page": "https://polyhaven.com/a/anniversary_lounge"
+    },
+    {
+      "id": "metro_noord",
+      "stratum": "indoor",
+      "authors": {
+        "Greg Zaal": "All"
+      },
+      "categories": [
+        "indoor",
+        "urban",
+        "artificial light",
+        "night",
+        "medium contrast"
+      ],
+      "page": "https://polyhaven.com/a/metro_noord"
+    },
+    {
+      "id": "squash_court",
+      "stratum": "indoor",
+      "authors": {
+        "Greg Zaal": "Photography",
+        "Jarod Guest": "Processing"
+      },
+      "categories": [
+        "indoor",
+        "artificial light",
+        "urban",
+        "medium contrast"
+      ],
+      "page": "https://polyhaven.com/a/squash_court"
+    },
+    {
+      "id": "white_chapel",
+      "stratum": "indoor",
+      "authors": {
+        "Jenelle van Heerden": "All"
+      },
+      "categories": [
+        "indoor",
+        "urban",
+        "natural light",
+        "medium contrast",
+        "midday"
+      ],
+      "page": "https://polyhaven.com/a/white_chapel"
+    }
+  ]
+}

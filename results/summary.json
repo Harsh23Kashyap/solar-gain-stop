@@ -1,0 +1,704 @@
+{
+  "primary_gain": 0.05,
+  "primary": {
+    "cases": 512,
+    "interval_minus_raw_pp": -0.17689715859223643,
+    "scene_bootstrap_ci95_pp": [
+      -0.372023948881114,
+      -0.03895511392211777
+    ],
+    "gains": 207,
+    "ties": 0,
+    "losses": 305,
+    "arms": {
+      "raw": {
+        "terminal": 0.9820122161577995,
+        "moves": 160.0,
+        "travel_deg": 452.50237879085114,
+        "exhausted": 1.0
+      },
+      "normalized": {
+        "terminal": 0.9802432445718773,
+        "moves": 28.17578125,
+        "travel_deg": 69.67296866728435,
+        "exhausted": 0.0
+      },
+      "interval": {
+        "terminal": 0.9802432445718773,
+        "moves": 28.17578125,
+        "travel_deg": 69.67296866728435,
+        "exhausted": 0.0
+      },
+      "corrected": {
+        "terminal": 0.9853160641338603,
+        "moves": 160.0,
+        "travel_deg": 452.5023787908512,
+        "exhausted": 1.0
+      }
+    },
+    "fixed_up": 0.7301765704841987,
+    "scenes": [
+      {
+        "scene": "summer_stage_02",
+        "delta_pp": -0.6219245211351352
+      },
+      {
+        "scene": "vatican_road",
+        "delta_pp": 0.06477632858526913
+      },
+      {
+        "scene": "residential_garden",
+        "delta_pp": -0.12826031428745874
+      },
+      {
+        "scene": "palermo_park",
+        "delta_pp": -0.14992108599094606
+      },
+      {
+        "scene": "signal_hill_sunrise",
+        "delta_pp": -0.017602625317235734
+      },
+      {
+        "scene": "braustuble_alley",
+        "delta_pp": -0.01647811417257207
+      },
+      {
+        "scene": "bloem_train_track_cloudy",
+        "delta_pp": -0.12429794317038584
+      },
+      {
+        "scene": "wide_street_01",
+        "delta_pp": -0.07689909388136282
+      },
+      {
+        "scene": "old_room",
+        "delta_pp": -0.06370628593063178
+      },
+      {
+        "scene": "aerodynamics_workshop",
+        "delta_pp": -0.25679861992705005
+      },
+      {
+        "scene": "vintage_measuring_lab",
+        "delta_pp": 0.011831807882697193
+      },
+      {
+        "scene": "pretville_cinema",
+        "delta_pp": -0.0914953767734785
+      },
+      {
+        "scene": "anniversary_lounge",
+        "delta_pp": -1.3929471356132765
+      },
+      {
+        "scene": "metro_noord",
+        "delta_pp": 0.12203512100396573
+      },
+      {
+        "scene": "squash_court",
+        "delta_pp": -0.028751410976766284
+      },
+      {
+        "scene": "white_chapel",
+        "delta_pp": -0.059915267771415426
+      }
+    ]
+  },
+  "all_gain_settings": {
+    "0": {
+      "cases": 512,
+      "interval_minus_raw_pp": 0.0,
+      "scene_bootstrap_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "gains": 0,
+      "ties": 512,
+      "losses": 0,
+      "arms": {
+        "raw": {
+          "terminal": 0.9853160641338603,
+          "moves": 160.0,
+          "travel_deg": 452.5023787908512,
+          "exhausted": 1.0
+        },
+        "normalized": {
+          "terminal": 0.9853160641338603,
+          "moves": 160.0,
+          "travel_deg": 452.5023787908512,
+          "exhausted": 1.0
+        },
+        "interval": {
+          "terminal": 0.9853160641338603,
+          "moves": 160.0,
+          "travel_deg": 452.5023787908512,
+          "exhausted": 1.0
+        },
+        "corrected": {
+          "terminal": 0.9853160641338603,
+          "moves": 160.0,
+          "travel_deg": 452.5023787908512,
+          "exhausted": 1.0
+        }
+      },
+      "fixed_up": 0.7301765704841987,
+      "scenes": [
+        {
+          "scene": "summer_stage_02",
+          "delta_pp": 0.0
+        },
+        {
+          "scene": "vatican_road",
+          "delta_pp": 0.0
+        },
+        {
+          "scene": "residential_garden",
+          "delta_pp": 0.0
+        },
+        {
+          "scene": "palermo_park",
+          "delta_pp": 0.0
+        },
+        {
+          "scene": "signal_hill_sunrise",
+          "delta_pp": 0.0
+        },
+        {
+          "scene": "braustuble_alley",
+          "delta_pp": 0.0
+        },
+        {
+          "scene": "bloem_train_track_cloudy",
+          "delta_pp": 0.0
+        },
+        {
+          "scene": "wide_street_01",
+          "delta_pp": 0.0
+        },
+        {
+          "scene": "old_room",
+          "delta_pp": 0.0
+        },
+        {
+          "scene": "aerodynamics_workshop",
+          "delta_pp": 0.0
+        },
+        {
+          "scene": "vintage_measuring_lab",
+          "delta_pp": 0.0
+        },
+        {
+          "scene": "pretville_cinema",
+          "delta_pp": 0.0
+        },
+        {
+          "scene": "anniversary_lounge",
+          "delta_pp": 0.0
+        },
+        {
+          "scene": "metro_noord",
+          "delta_pp": 0.0
+        },
+        {
+          "scene": "squash_court",
+          "delta_pp": 0.0
+        },
+        {
+          "scene": "white_chapel",
+          "delta_pp": 0.0
+        }
+      ]
+    },
+    "0.02": {
+      "cases": 512,
+      "interval_minus_raw_pp": 0.03162673650825205,
+      "scene_bootstrap_ci95_pp": [
+        -0.004602021605770202,
+        0.06980232823724448
+      ],
+      "gains": 307,
+      "ties": 0,
+      "losses": 205,
+      "arms": {
+        "raw": {
+          "terminal": 0.9848298261676038,
+          "moves": 160.0,
+          "travel_deg": 452.502378790851,
+          "exhausted": 1.0
+        },
+        "normalized": {
+          "terminal": 0.9851460935326863,
+          "moves": 29.380859375,
+          "travel_deg": 74.70664627304234,
+          "exhausted": 0.0
+        },
+        "interval": {
+          "terminal": 0.9851460935326863,
+          "moves": 29.380859375,
+          "travel_deg": 74.70664627304234,
+          "exhausted": 0.0
+        },
+        "corrected": {
+          "terminal": 0.9853160641338603,
+          "moves": 160.0,
+          "travel_deg": 452.5023787908512,
+          "exhausted": 1.0
+        }
+      },
+      "fixed_up": 0.7301765704841987,
+      "scenes": [
+        {
+          "scene": "summer_stage_02",
+          "delta_pp": -0.15243367510856046
+        },
+        {
+          "scene": "vatican_road",
+          "delta_pp": 0.06969694601694047
+        },
+        {
+          "scene": "residential_garden",
+          "delta_pp": 0.02945478250596309
+        },
+        {
+          "scene": "palermo_park",
+          "delta_pp": 0.016906622055765444
+        },
+        {
+          "scene": "signal_hill_sunrise",
+          "delta_pp": 0.02326485678591332
+        },
+        {
+          "scene": "braustuble_alley",
+          "delta_pp": 0.017087053777753783
+        },
+        {
+          "scene": "bloem_train_track_cloudy",
+          "delta_pp": -0.00019331001736948294
+        },
+        {
+          "scene": "wide_street_01",
+          "delta_pp": 0.028163150701544792
+        },
+        {
+          "scene": "old_room",
+          "delta_pp": 0.04223237102995159
+        },
+        {
+          "scene": "aerodynamics_workshop",
+          "delta_pp": 0.0067628425877437615
+        },
+        {
+          "scene": "vintage_measuring_lab",
+          "delta_pp": -0.0046866563896994645
+        },
+        {
+          "scene": "pretville_cinema",
+          "delta_pp": 0.05766043747607481
+        },
+        {
+          "scene": "anniversary_lounge",
+          "delta_pp": 0.24800568322412495
+        },
+        {
+          "scene": "metro_noord",
+          "delta_pp": 0.10572274430070971
+        },
+        {
+          "scene": "squash_court",
+          "delta_pp": 0.0002460225328255322
+        },
+        {
+          "scene": "white_chapel",
+          "delta_pp": 0.01813791265235093
+        }
+      ]
+    },
+    "0.05": {
+      "cases": 512,
+      "interval_minus_raw_pp": -0.17689715859223643,
+      "scene_bootstrap_ci95_pp": [
+        -0.372023948881114,
+        -0.03895511392211777
+      ],
+      "gains": 207,
+      "ties": 0,
+      "losses": 305,
+      "arms": {
+        "raw": {
+          "terminal": 0.9820122161577995,
+          "moves": 160.0,
+          "travel_deg": 452.50237879085114,
+          "exhausted": 1.0
+        },
+        "normalized": {
+          "terminal": 0.9802432445718773,
+          "moves": 28.17578125,
+          "travel_deg": 69.67296866728435,
+          "exhausted": 0.0
+        },
+        "interval": {
+          "terminal": 0.9802432445718773,
+          "moves": 28.17578125,
+          "travel_deg": 69.67296866728435,
+          "exhausted": 0.0
+        },
+        "corrected": {
+          "terminal": 0.9853160641338603,
+          "moves": 160.0,
+          "travel_deg": 452.5023787908512,
+          "exhausted": 1.0
+        }
+      },
+      "fixed_up": 0.7301765704841987,
+      "scenes": [
+        {
+          "scene": "summer_stage_02",
+          "delta_pp": -0.6219245211351352
+        },
+        {
+          "scene": "vatican_road",
+          "delta_pp": 0.06477632858526913
+        },
+        {
+          "scene": "residential_garden",
+          "delta_pp": -0.12826031428745874
+        },
+        {
+          "scene": "palermo_park",
+          "delta_pp": -0.14992108599094606
+        },
+        {
+          "scene": "signal_hill_sunrise",
+          "delta_pp": -0.017602625317235734
+        },
+        {
+          "scene": "braustuble_alley",
+          "delta_pp": -0.01647811417257207
+        },
+        {
+          "scene": "bloem_train_track_cloudy",
+          "delta_pp": -0.12429794317038584
+        },
+        {
+          "scene": "wide_street_01",
+          "delta_pp": -0.07689909388136282
+        },
+        {
+          "scene": "old_room",
+          "delta_pp": -0.06370628593063178
+        },
+        {
+          "scene": "aerodynamics_workshop",
+          "delta_pp": -0.25679861992705005
+        },
+        {
+          "scene": "vintage_measuring_lab",
+          "delta_pp": 0.011831807882697193
+        },
+        {
+          "scene": "pretville_cinema",
+          "delta_pp": -0.0914953767734785
+        },
+        {
+          "scene": "anniversary_lounge",
+          "delta_pp": -1.3929471356132765
+        },
+        {
+          "scene": "metro_noord",
+          "delta_pp": 0.12203512100396573
+        },
+        {
+          "scene": "squash_court",
+          "delta_pp": -0.028751410976766284
+        },
+        {
+          "scene": "white_chapel",
+          "delta_pp": -0.059915267771415426
+        }
+      ]
+    },
+    "0.1": {
+      "cases": 512,
+      "interval_minus_raw_pp": -0.8232478749278411,
+      "scene_bootstrap_ci95_pp": [
+        -1.0875945649023333,
+        -0.5980801441477495
+      ],
+      "gains": 171,
+      "ties": 0,
+      "losses": 341,
+      "arms": {
+        "raw": {
+          "terminal": 0.9714506479956548,
+          "moves": 160.0,
+          "travel_deg": 452.50237879085097,
+          "exhausted": 1.0
+        },
+        "normalized": {
+          "terminal": 0.9632181692463765,
+          "moves": 26.666015625,
+          "travel_deg": 63.44439541426778,
+          "exhausted": 0.0
+        },
+        "interval": {
+          "terminal": 0.9632181692463765,
+          "moves": 26.666015625,
+          "travel_deg": 63.44439541426778,
+          "exhausted": 0.0
+        },
+        "corrected": {
+          "terminal": 0.9853160641338603,
+          "moves": 160.0,
+          "travel_deg": 452.5023787908512,
+          "exhausted": 1.0
+        }
+      },
+      "fixed_up": 0.7301765704841987,
+      "scenes": [
+        {
+          "scene": "summer_stage_02",
+          "delta_pp": -2.0282226509372108
+        },
+        {
+          "scene": "vatican_road",
+          "delta_pp": -1.069256790661367
+        },
+        {
+          "scene": "residential_garden",
+          "delta_pp": -0.7827698258810016
+        },
+        {
+          "scene": "palermo_park",
+          "delta_pp": -0.7430554993733417
+        },
+        {
+          "scene": "signal_hill_sunrise",
+          "delta_pp": -0.21818243116950958
+        },
+        {
+          "scene": "braustuble_alley",
+          "delta_pp": -0.5319549414103043
+        },
+        {
+          "scene": "bloem_train_track_cloudy",
+          "delta_pp": -0.6653051163967548
+        },
+        {
+          "scene": "wide_street_01",
+          "delta_pp": -0.43047378504846473
+        },
+        {
+          "scene": "old_room",
+          "delta_pp": -0.535910462303497
+        },
+        {
+          "scene": "aerodynamics_workshop",
+          "delta_pp": -1.2773853804462905
+        },
+        {
+          "scene": "vintage_measuring_lab",
+          "delta_pp": -0.43448593387422696
+        },
+        {
+          "scene": "pretville_cinema",
+          "delta_pp": -0.6724311178987346
+        },
+        {
+          "scene": "anniversary_lounge",
+          "delta_pp": -1.9190585250872874
+        },
+        {
+          "scene": "metro_noord",
+          "delta_pp": -0.7070820244066242
+        },
+        {
+          "scene": "squash_court",
+          "delta_pp": -0.8058381818141318
+        },
+        {
+          "scene": "white_chapel",
+          "delta_pp": -0.35055333213671136
+        }
+      ]
+    }
+  },
+  "worst_primary_losses": [
+    {
+      "id": "anniversary_lounge-g05-p2-s6",
+      "scene": "anniversary_lounge",
+      "stratum": "indoor",
+      "gain": 0.05,
+      "pattern": 2,
+      "start": 6,
+      "fixed_up": 0.5728992520938271,
+      "arms": {
+        "raw": {
+          "terminal": 0.9986206151199177,
+          "moves": 160,
+          "travel_deg": 452.5023787908523,
+          "exhausted": true
+        },
+        "normalized": {
+          "terminal": 0.8493021472179736,
+          "moves": 18,
+          "travel_deg": 35.99999999999632,
+          "exhausted": false
+        },
+        "interval": {
+          "terminal": 0.8493021472179736,
+          "moves": 18,
+          "travel_deg": 35.99999999999632,
+          "exhausted": false
+        },
+        "corrected": {
+          "terminal": 0.9682352082232268,
+          "moves": 160,
+          "travel_deg": 452.50237879084784,
+          "exhausted": true
+        }
+      }
+    },
+    {
+      "id": "anniversary_lounge-g05-p2-s0",
+      "scene": "anniversary_lounge",
+      "stratum": "indoor",
+      "gain": 0.05,
+      "pattern": 2,
+      "start": 0,
+      "fixed_up": 0.5728992520938271,
+      "arms": {
+        "raw": {
+          "terminal": 0.9970899428032987,
+          "moves": 160,
+          "travel_deg": 452.50237879085023,
+          "exhausted": true
+        },
+        "normalized": {
+          "terminal": 0.8481320899894433,
+          "moves": 48,
+          "travel_deg": 110.90651761396573,
+          "exhausted": false
+        },
+        "interval": {
+          "terminal": 0.8481320899894433,
+          "moves": 48,
+          "travel_deg": 110.90651761396573,
+          "exhausted": false
+        },
+        "corrected": {
+          "terminal": 0.9651721768673699,
+          "moves": 160,
+          "travel_deg": 452.50237879084955,
+          "exhausted": true
+        }
+      }
+    },
+    {
+      "id": "anniversary_lounge-g05-p2-s3",
+      "scene": "anniversary_lounge",
+      "stratum": "indoor",
+      "gain": 0.05,
+      "pattern": 2,
+      "start": 3,
+      "fixed_up": 0.5728992520938271,
+      "arms": {
+        "raw": {
+          "terminal": 0.9972436595369208,
+          "moves": 160,
+          "travel_deg": 452.50237879084983,
+          "exhausted": true
+        },
+        "normalized": {
+          "terminal": 0.8502759818801056,
+          "moves": 25,
+          "travel_deg": 53.312559469766654,
+          "exhausted": false
+        },
+        "interval": {
+          "terminal": 0.8502759818801056,
+          "moves": 25,
+          "travel_deg": 53.312559469766654,
+          "exhausted": false
+        },
+        "corrected": {
+          "terminal": 0.9654920776032254,
+          "moves": 160,
+          "travel_deg": 452.50237879084943,
+          "exhausted": true
+        }
+      }
+    },
+    {
+      "id": "metro_noord-g05-p1-s3",
+      "scene": "metro_noord",
+      "stratum": "indoor",
+      "gain": 0.05,
+      "pattern": 1,
+      "start": 3,
+      "fixed_up": 0.9646858937665771,
+      "arms": {
+        "raw": {
+          "terminal": 0.9858872347205649,
+          "moves": 160,
+          "travel_deg": 452.50237879085194,
+          "exhausted": true
+        },
+        "normalized": {
+          "terminal": 0.9222523778950781,
+          "moves": 7,
+          "travel_deg": 14.828139867442278,
+          "exhausted": false
+        },
+        "interval": {
+          "terminal": 0.9222523778950781,
+          "moves": 7,
+          "travel_deg": 14.828139867442278,
+          "exhausted": false
+        },
+        "corrected": {
+          "terminal": 0.977937512871755,
+          "moves": 160,
+          "travel_deg": 452.50237879085023,
+          "exhausted": true
+        }
+      }
+    },
+    {
+      "id": "summer_stage_02-g05-p2-s0",
+      "scene": "summer_stage_02",
+      "stratum": "outdoor_urban",
+      "gain": 0.05,
+      "pattern": 2,
+      "start": 0,
+      "fixed_up": 0.9873454033221781,
+      "arms": {
+        "raw": {
+          "terminal": 0.9793903043454601,
+          "moves": 160,
+          "travel_deg": 452.5023787908515,
+          "exhausted": true
+        },
+        "normalized": {
+          "terminal": 0.9241380249279388,
+          "moves": 33,
+          "travel_deg": 65.99999999999592,
+          "exhausted": false
+        },
+        "interval": {
+          "terminal": 0.9241380249279388,
+          "moves": 33,
+          "travel_deg": 65.99999999999592,
+          "exhausted": false
+        },
+        "corrected": {
+          "terminal": 0.9996848896825927,
+          "moves": 160,
+          "travel_deg": 452.5023787908541,
+          "exhausted": true
+        }
+      }
+    }
+  ],
+  "normalized_interval_exact_equality": true,
+  "limits": "External selected16scene numerical diagnostic; terminal relative irradiance and angular travel only, not UrbanSky reproduction, net energy or hardware validation."
+}

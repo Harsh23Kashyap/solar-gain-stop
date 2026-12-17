@@ -1,0 +1,6 @@
+import fs from 'node:fs';
+import {sensors,irradiance} from '../site/math.mjs';
+const root=new URL('../',import.meta.url);let cases=0,readings=0,max=0;
+const cohort=JSON.parse(fs.readFileSync(new URL('cohort.json',root))).scenes;
+for(const s of cohort){const b=JSON.parse(fs.readFileSync(new URL('site/data/'+s.id+'.json',root)));for(const c of b.cases){for(const arm of ['raw','interval']){const n=c.paths[arm].at(-1);if(Math.abs(irradiance(b.field,n)-c.arms[arm].terminal)>1e-12)throw Error(c.id+' terminal');for(let step=0;step<160;step++){const v=sensors(b.field,c.paths[arm][step],c.gains,c.gain);for(const x of v){if(x.truth<x.lower-1e-12||x.truth>x.upper+1e-12)throw Error('gain bound');readings++;}const actual=v.map(x=>x.measured),d=[actual[0]-actual[1],actual[2]-actual[3]];const expected=d.map((x,j)=>arm==='raw'?Math.sign(x):Math.abs(x)>c.gain*(actual[j*2]+actual[j*2+1])+1e-12?Math.sign(x):0);const saved=c.decisions[arm][step];if(saved.some((x,j)=>x!==expected[j]))throw Error(c.id+' decision '+step);}}cases++;}}
+console.log(JSON.stringify({passed:true,cases,detector_readings:readings,scope:'All browser math decisions and terminal readouts against saved case projections; not browser interaction or physical fidelity.'}));

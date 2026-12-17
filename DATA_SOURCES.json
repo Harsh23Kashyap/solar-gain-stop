@@ -1,0 +1,354 @@
+[
+  {
+    "id": "summer_stage_02",
+    "stratum": "outdoor_urban",
+    "authors": {
+      "Sergej Majboroda": "All"
+    },
+    "categories": [
+      "outdoor",
+      "urban",
+      "nature",
+      "morning-afternoon",
+      "clear",
+      "low contrast",
+      "natural light"
+    ],
+    "page": "https://polyhaven.com/a/summer_stage_02",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/summer_stage_02_1k.hdr",
+    "bytes": 1605287,
+    "md5": "f2925320574ac103737f2ae079baea34",
+    "sha256": "e7f7ef95cd9a84c2554122eb90e49a761507feb5632ef8f57351b59c51898319",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "vatican_road",
+    "stratum": "outdoor_urban",
+    "authors": {
+      "Greg Zaal": "All",
+      "Rico Cilliers": "Backplates"
+    },
+    "categories": [
+      "outdoor",
+      "urban",
+      "sunrise-sunset",
+      "clear",
+      "medium contrast",
+      "natural light"
+    ],
+    "page": "https://polyhaven.com/a/vatican_road",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/vatican_road_1k.hdr",
+    "bytes": 1589760,
+    "md5": "a4d0ccfef6070c24f7661d55ac10b236",
+    "sha256": "2feb323c826131fef19a3ce38447c71d1cfc88a65b38e2dea8903d88e289a36a",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "residential_garden",
+    "stratum": "outdoor_urban",
+    "authors": {
+      "Greg Zaal": "All",
+      "Rico Cilliers": "Backplates"
+    },
+    "categories": [
+      "outdoor",
+      "urban",
+      "midday",
+      "overcast",
+      "low contrast",
+      "natural light"
+    ],
+    "page": "https://polyhaven.com/a/residential_garden",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/residential_garden_1k.hdr",
+    "bytes": 1641210,
+    "md5": "63b234079a91b64b3ad94b1bfb13a371",
+    "sha256": "91fe8d936ee73d626120630adaac0a7fac2ad7f93afdf0aa5550788b9e622a0d",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "palermo_park",
+    "stratum": "outdoor_urban",
+    "authors": {
+      "Andreas Mischok": "All"
+    },
+    "categories": [
+      "outdoor",
+      "nature",
+      "urban",
+      "morning-afternoon",
+      "low contrast",
+      "natural light"
+    ],
+    "page": "https://polyhaven.com/a/palermo_park",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/palermo_park_1k.hdr",
+    "bytes": 1789328,
+    "md5": "f9d5aacd28be6cf69a1aa81e6d22693e",
+    "sha256": "3edf53d27a70d376b79d4ad9ffb8e1dfae5675ae2d2235fee9149f5d1f345eb1",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "signal_hill_sunrise",
+    "stratum": "outdoor_urban",
+    "authors": {
+      "Greg Zaal": "All",
+      "Rico Cilliers": "Backplates"
+    },
+    "categories": [
+      "outdoor",
+      "nature",
+      "urban",
+      "sunrise-sunset",
+      "partly cloudy",
+      "high contrast",
+      "natural light"
+    ],
+    "page": "https://polyhaven.com/a/signal_hill_sunrise",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/signal_hill_sunrise_1k.hdr",
+    "bytes": 1466437,
+    "md5": "6245187232b805d255988ae27ed31e1f",
+    "sha256": "85b3a62021d70068209d520f6dd287db283981444407c6ddfe0c3b52f6db0452",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "braustuble_alley",
+    "stratum": "outdoor_urban",
+    "authors": {
+      "Elvis Posa": "All"
+    },
+    "categories": [
+      "outdoor",
+      "urban",
+      "natural light",
+      "low contrast",
+      "overcast",
+      "midday"
+    ],
+    "page": "https://polyhaven.com/a/braustuble_alley",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/braustuble_alley_1k.hdr",
+    "bytes": 1704829,
+    "md5": "c8c38a545e0ae661830f69c83b34079c",
+    "sha256": "af4ef72e21c37d81547faf5b938180926a055a230634fcf8a047ddeef3629d70",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "bloem_train_track_cloudy",
+    "stratum": "outdoor_urban",
+    "authors": {
+      "Jenelle van Heerden": "Photography",
+      "Greg Zaal": "Processing"
+    },
+    "categories": [
+      "nature",
+      "outdoor",
+      "natural light",
+      "partly cloudy",
+      "low contrast",
+      "morning-afternoon",
+      "urban"
+    ],
+    "page": "https://polyhaven.com/a/bloem_train_track_cloudy",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/bloem_train_track_cloudy_1k.hdr",
+    "bytes": 1663265,
+    "md5": "a7ae402182415a76ef9102ea7bd81c13",
+    "sha256": "67a451a1fd35b1c622823f0fc76f07d5e77b4e4dc7ca08c17600244edc30d869",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "wide_street_01",
+    "stratum": "outdoor_urban",
+    "authors": {
+      "Sergej Majboroda": "All"
+    },
+    "categories": [
+      "outdoor",
+      "urban",
+      "midday",
+      "clear",
+      "high contrast",
+      "natural light"
+    ],
+    "page": "https://polyhaven.com/a/wide_street_01",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/wide_street_01_1k.hdr",
+    "bytes": 1474393,
+    "md5": "5138acea259b7b72b0dce4fdff0d27ce",
+    "sha256": "7f1d096001e9d206a7ad03666049af5c5705ba800337eb2bd35c1a31e3625d36",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "old_room",
+    "stratum": "indoor",
+    "authors": {
+      "Sergej Majboroda": "All"
+    },
+    "categories": [
+      "indoor",
+      "urban",
+      "morning-afternoon",
+      "low contrast",
+      "natural light"
+    ],
+    "page": "https://polyhaven.com/a/old_room",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/old_room_1k.hdr",
+    "bytes": 1610118,
+    "md5": "cbada9bb6c45da61d47794bd4971550d",
+    "sha256": "0f30ea16d212f485c1d2b4c1234707ce6d17657a0f2db553b3f181ed8d8d66cc",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "aerodynamics_workshop",
+    "stratum": "indoor",
+    "authors": {
+      "Oliksiy Yakovlyev": "All"
+    },
+    "categories": [
+      "indoor",
+      "urban",
+      "morning-afternoon",
+      "medium contrast",
+      "natural light",
+      "artificial light"
+    ],
+    "page": "https://polyhaven.com/a/aerodynamics_workshop",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/aerodynamics_workshop_1k.hdr",
+    "bytes": 1488808,
+    "md5": "d697c35023a899f39a6ce2e334b47dec",
+    "sha256": "a023beb0e6c4835c39fd5b6a6b0617abeac29c6cc7a9831037d79a5ee98dab92",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "vintage_measuring_lab",
+    "stratum": "indoor",
+    "authors": {
+      "Oliksiy Yakovlyev": "All"
+    },
+    "categories": [
+      "indoor",
+      "urban",
+      "medium contrast",
+      "natural light",
+      "artificial light"
+    ],
+    "page": "https://polyhaven.com/a/vintage_measuring_lab",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/vintage_measuring_lab_1k.hdr",
+    "bytes": 1632977,
+    "md5": "f33b46693c0bb1e9c0d3db92b514c9b9",
+    "sha256": "3dcc010490870b894d8140f72d0c3f7067183597723a00eae8fbc9a00fb8cc14",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "pretville_cinema",
+    "stratum": "indoor",
+    "authors": {
+      "Dimitrios Savva": "Photography",
+      "Jarod Guest": "Processing"
+    },
+    "categories": [
+      "indoor",
+      "artificial light",
+      "medium contrast",
+      "urban"
+    ],
+    "page": "https://polyhaven.com/a/pretville_cinema",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/pretville_cinema_1k.hdr",
+    "bytes": 1547747,
+    "md5": "8d16a44c599130ea8991fcbf1569c30b",
+    "sha256": "887c9078539bf4e0737a22d4d2e1150275664f217e346072495d8e60ca08ab2e",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "anniversary_lounge",
+    "stratum": "indoor",
+    "authors": {
+      "Greg Zaal": "All"
+    },
+    "categories": [
+      "indoor",
+      "urban",
+      "medium contrast",
+      "natural light",
+      "artificial light"
+    ],
+    "page": "https://polyhaven.com/a/anniversary_lounge",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/anniversary_lounge_1k.hdr",
+    "bytes": 1612616,
+    "md5": "526883ad3e5f7d355276cb31b5527269",
+    "sha256": "7ca7917180c19864e7c4dba97a2c4660eb91c22307e4afed6f044759bc285721",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "metro_noord",
+    "stratum": "indoor",
+    "authors": {
+      "Greg Zaal": "All"
+    },
+    "categories": [
+      "indoor",
+      "urban",
+      "artificial light",
+      "night",
+      "medium contrast"
+    ],
+    "page": "https://polyhaven.com/a/metro_noord",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/metro_noord_1k.hdr",
+    "bytes": 1745415,
+    "md5": "341b0e5c1af242131ef9373137971e24",
+    "sha256": "c752d74f5ad49538f335018935d03bbd6fbc754e1bbdafdd7cb575b13ba3cb65",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "squash_court",
+    "stratum": "indoor",
+    "authors": {
+      "Greg Zaal": "Photography",
+      "Jarod Guest": "Processing"
+    },
+    "categories": [
+      "indoor",
+      "artificial light",
+      "urban",
+      "medium contrast"
+    ],
+    "page": "https://polyhaven.com/a/squash_court",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/squash_court_1k.hdr",
+    "bytes": 1622268,
+    "md5": "bfe00fdbb7e89aead28c5e24653f832b",
+    "sha256": "e293b50f325a4cff94f3a59d77569d441b4276594019a7162d79bda096a81ceb",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "white_chapel",
+    "stratum": "indoor",
+    "authors": {
+      "Jenelle van Heerden": "All"
+    },
+    "categories": [
+      "indoor",
+      "urban",
+      "natural light",
+      "medium contrast",
+      "midday"
+    ],
+    "page": "https://polyhaven.com/a/white_chapel",
+    "status": "acquired",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/white_chapel_1k.hdr",
+    "bytes": 1699615,
+    "md5": "e34670a8f30ba4b3a44a3759b0a11c2a",
+    "sha256": "49e4c8eb11aa8b9c6110b8fb1ce253f3e611e1c11bee5e00cfaf8165c4617ced",
+    "license": "CC0-1.0"
+  }
+]
